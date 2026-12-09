@@ -1,5 +1,150 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "",
-  "items": []
+  "updatedAt": "2026-12-09T03:41:02Z",
+  "items": [
+    {
+      "name": "connectops-gh",
+      "category": "ops",
+      "type": "connector",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/connectops-gh",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "ops/connectops-gh.md",
+      "description": "gh issue/仓库操作连接器",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "connectops-developer",
+      "category": "ops",
+      "type": "connector",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/connectops-developer",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "ops/connectops-developer.md",
+      "description": "developer 会话开发连接器",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "connectops-deploy",
+      "category": "ops",
+      "type": "connector",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/connectops-deploy",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "ops/connectops-deploy.md",
+      "description": "部署连接器",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "connectops-code-audit",
+      "category": "ops",
+      "type": "connector",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/connectops-code-audit",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "ops/connectops-code-audit.md",
+      "description": "代码审核连接器（verify 硬 gate）",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "connectops-log-collector",
+      "category": "ops",
+      "type": "connector",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/connectops-log-collector",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "ops/connectops-log-collector.md",
+      "description": "日志收集过滤连接器",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "connectops-mail",
+      "category": "ops",
+      "type": "connector",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/connectops-mail",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "ops/connectops-mail.md",
+      "description": "邮件连接器",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "builtin-devops-core",
+      "category": "system-template",
+      "type": "template",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/builtin-devops-core.md",
+      "description": "领单→写码→verify→合并修复主流程模板",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "daily-page-audit",
+      "category": "system-template",
+      "type": "template",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/daily-page-audit.md",
+      "description": "每日全站页面审计→不满足项触发修复模板",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "gh-issue-trigger",
+      "category": "system-template",
+      "type": "template",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/gh-issue-trigger.md",
+      "description": "gh issues 轮询领单派发模板",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "core-system-developer-loop",
+      "category": "system-template",
+      "type": "template",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/core-system-developer-loop.md",
+      "description": "自循环消化 loop 模板",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "agent-release",
+      "category": "system-template",
+      "type": "template",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/agent-release.md",
+      "description": "agent 发布/升级流程模板",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "workflow-session-analysis",
+      "category": "system-template",
+      "type": "template",
+      "origin": "builtin",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/workflow-session-analysis.md",
+      "description": "会话产物分析模板",
+      "submittedBy": "seed"
+    }
+  ]
 }
