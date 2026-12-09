@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:41:02Z",
+  "updatedAt": "2026-12-09T03:44:41Z",
   "items": [
     {
       "name": "connectops-gh",
@@ -144,6 +144,30 @@
       "digest": "",
       "entry": "system-templates/workflow-session-analysis.md",
       "description": "会话产物分析模板",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "cored-bug-report",
+      "category": "system-template",
+      "type": "template",
+      "origin": "official",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/cored-bug-report.md",
+      "description": "cored-bug-report（标准版内置，默认不开启）",
+      "submittedBy": "seed"
+    },
+    {
+      "name": "cored-self-update",
+      "category": "system-template",
+      "type": "template",
+      "origin": "official",
+      "package": "github.com/friddle-self-recursive-agent/core_system_workservice",
+      "version": "v0.1.0",
+      "digest": "",
+      "entry": "system-templates/cored-self-update.md",
+      "description": "cored-self-update（标准版内置，默认不开启）",
       "submittedBy": "seed"
     }
   ]
