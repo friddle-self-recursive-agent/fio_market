@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:44:41Z",
+  "updatedAt": "2026-12-11T09:43:00Z",
   "items": [
     {
       "name": "connectops-gh",
@@ -169,6 +169,18 @@
       "entry": "system-templates/cored-self-update.md",
       "description": "cored-self-update（标准版内置，默认不开启）",
       "submittedBy": "seed"
+    },
+    {
+      "name": "connectops-codex",
+      "category": "ops",
+      "type": "connector",
+      "origin": "official",
+      "package": "github.com/friddle-self-recursive-agent/connectops-codex",
+      "version": "0.1.0",
+      "digest": "4ff757c14595bafb68727f720e52c368ec237cafb038ea33e937a8232f966864",
+      "entry": "ops/connectops-codex.md",
+      "description": "Codex CLI 调用与交互式授权连接器",
+      "submittedBy": "#1"
     }
   ]
 }
